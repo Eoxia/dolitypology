@@ -1,26 +1,38 @@
-# DOLITYPOLOGY FOR [DOLIBARR ERP CRM](https://www.dolibarr.org)
+# DoliTypology for [Dolibarr ERP CRM](https://www.dolibarr.org)
 
-## Features
+> [!WARNING]
+> **Projet abandonné / Deprecated project**
+>
+> Le module **DoliTypology** est désormais **abandonné** et n'est plus maintenu dans ce dépôt, afin d'être repris et maintenu collectivement par la communauté autour de l'intégration native des schémas dans Dolibarr.
+>
+> *This repository is **deprecated and no longer maintained**. Its concepts have moved into Dolibarr core and the community-maintained schemas ecosystem below.*
 
-Permettre d'avoir des typologies d'objets standards pour tous les utilisateurs et développeurs de Dolibarr
-Par exemple pour les produits :
-- Carte grise pour les véhicules
-- Bien immobilier
-- Etc..
-Pour les services
-- Location
-- Facture
-- FactureX, Chorus
-RH
-- Accident du travail
-Etc
+## Où aller maintenant ? / Where to go next
 
-Site proposant des "normalisation"
-https://schema.org/
+- **Intégration dans le cœur de Dolibarr** : [PR Dolibarr #38736 — `NEW: data model for schemas`](https://github.com/Dolibarr/dolibarr/pull/38736) (fusionnée — introduit le modèle de données `llx_schemas` et `llx_schemas_field` pour importer et appliquer des schémas JSON sur les objets Dolibarr).
+- **Communauté & maintenance** : [Dolibarr Partner Community](https://dolibarr-partner-community.org/)
+- **Dépôt Git communautaire des schémas** : [github.com/dolibarr-partner-community/schemas](https://github.com/dolibarr-partner-community/schemas)
+- **Catalogue de schémas CAP-REL** : [schemas.cap-rel.fr](https://schemas.cap-rel.fr/) (catalogue de modèles JSON prêts à l'emploi / preuve de concept).
 
-## Intégration dans le coeur de Dolibarr
+---
 
-** https://github.com/Dolibarr/dolibarr/pull/38736 **
+## Contexte & objectif initial (historique)
+
+Permettre de définir des typologies d'objets standards pour tous les utilisateurs et développeurs de Dolibarr :
+
+- **Produits** :
+  - Carte grise pour les véhicules
+  - Bien immobilier
+  - Etc.
+- **Services** :
+  - Location
+  - Facture
+  - Factur-X, Chorus
+- **RH** :
+  - Accident du travail
+  - Etc.
+
+Référence de normalisation : [schema.org](https://schema.org/)
 
 <!--
 ![Screenshot dolitypology](img/screenshot_dolitypology.png?raw=true "DoliTypology"){imgmd}
